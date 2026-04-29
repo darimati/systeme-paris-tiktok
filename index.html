@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>시스템파리 × DARIMATI | TikTok 마케팅 제안서</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=DM+Mono:wght@400;500&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #0a0a0a;
+    --white: #f8f6f2;
+    --red: #e8352a;
+    --tiktok-blue: #69c9d0;
+    --tiktok-pink: #ee1d52;
+    --gold: #c9a84c;
+    --gray-100: #f0ede8;
+    --gray-200: #d8d4cd;
+    --gray-500: #8a8680;
+    --gray-800: #2a2825;
+    --accent: #ee1d52;
+    --section-pad: 80px 48px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--white);
+    color: var(--black);
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--black);
+    color: var(--white);
+    padding: 100px 48px 80px;
+    position: relative;
+    overflow: hidden;
+    min-height: 520px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+
+  .hero::before {
+    content: 'TikTok';
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 320px;
+    color: rgba(255,255,255,0.03);
+    position: absolute;
+    top: -40px;
+    right: -30px;
+    line-height: 1;
+    pointer-events: none;
+    letter-spacing: -4px;
+  }
+
+  .hero-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    color: var(--tiktok-blue);
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .hero-tag::before {
+    content: '';
+    display: inline-block;
+    width: 32px;
+    height: 1px;
+    background: var(--tiktok-blue);
+  }
+
+  .hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(52px, 7vw, 96px);
+    line-height: 0.95;
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 span.accent { color: var(--tiktok-pink); }
+
+  .hero-sub {
+    font-size: 16px;
+    color: rgba(248,246,242,0.6);
+    margin-top: 20px;
+    font-weight: 300;
+    max-width: 520px;
+  }
+
+  .hero-kv {
+    position: absolute;
+    top: 60px;
+    right: 48px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: rgba(248,246,242,0.3);
+    text-align: right;
+    line-height: 2;
+  }
+
+  /* ── SUMMARY BAND ── */
+  .summary-band {
+    background: var(--tiktok-pink);
+    color: var(--white);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-bottom: 2px solid var(--black);
+  }
+
+  .summary-item {
+    padding: 32px 36px;
+    border-right: 1px solid rgba(255,255,255,0.2);
+  }
+  .summary-item:last-child { border-right: none; }
+
+  .summary-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.7;
+    margin-bottom: 8px;
+  }
+
+  .summary-value {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  /* ── SECTION ── */
+  .section {
+    padding: var(--section-pad);
+    border-bottom: 1px solid var(--gray-200);
+  }
+
+  .section:nth-child(even) { background: var(--gray-100); }
+
+  .section-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--gray-500);
+    margin-bottom: 4px;
+  }
+
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(28px, 4vw, 48px);
+    letter-spacing: 0.5px;
+    line-height: 1;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .section-title .title-bar {
+    display: inline-block;
+    width: 4px;
+    height: 1em;
+    background: var(--tiktok-pink);
+  }
+
+  /* ── CALLOUT BOX ── */
+  .callout {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-left: 4px solid var(--tiktok-blue);
+    padding: 20px 24px;
+    margin-bottom: 32px;
+    border-radius: 0 4px 4px 0;
+  }
+
+  .callout.pink { border-left-color: var(--tiktok-pink); }
+  .callout.gold { border-left-color: var(--gold); background: #fdf9ef; }
+
+  .callout-icon {
+    font-size: 14px;
+    margin-bottom: 6px;
+    display: block;
+    opacity: 0.7;
+  }
+
+  .callout p { font-size: 14px; color: var(--gray-800); }
+  .callout strong { color: var(--black); }
+
+  /* ── BAR CHART ── */
+  .bar-chart { margin: 24px 0; }
+
+  .bar-row {
+    display: grid;
+    grid-template-columns: 100px 1fr 160px;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 12px;
+  }
+
+  .bar-label {
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  .bar-track {
+    height: 32px;
+    background: var(--gray-200);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+
+  .bar-fill {
+    height: 100%;
+    border-radius: 2px;
+    transition: width 1s ease;
+  }
+
+  .bar-fill.china { background: #e8352a; width: 100%; }
+  .bar-fill.japan { background: #2a2825; width: 70%; }
+  .bar-fill.sea   { background: #4a4845; width: 37%; }
+  .bar-fill.taiwan{ background: #6a6865; width: 32%; }
+  .bar-fill.us    { background: #8a8885; width: 29%; }
+  .bar-fill.other { background: #aaa8a5; width: 88%; }
+
+  .bar-fill.tiktok-seoul  { background: var(--tiktok-pink); width: 100%; }
+  .bar-fill.tiktok-korea  { background: var(--tiktok-blue); width: 13%; }
+  .bar-fill.xhs-post      { background: #c9a84c; width: 3%; }
+  .bar-fill.xhs-search    { background: #e0c070; width: 11%; }
+
+  .bar-stat {
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    color: var(--gray-800);
+    text-align: right;
+  }
+
+  .bar-stat.highlight {
+    color: var(--tiktok-pink);
+    font-weight: 700;
+    font-size: 15px;
+  }
+
+  .source-note {
+    font-size: 11px;
+    color: var(--gray-500);
+    font-style: italic;
+    margin-top: 16px;
+    padding: 12px 16px;
+    background: rgba(0,0,0,0.03);
+    border-radius: 2px;
+  }
+
+  /* ── INFO BOX ROW ── */
+  .info-box {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    padding: 20px 24px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+  }
+
+  .info-box h4 {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .info-box p { font-size: 13px; color: var(--gray-800); }
+
+  /* ── BENCHMARK CARDS ── */
+  .benchmark-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+  }
+
+  .benchmark-card {
+    border: 1px solid var(--gray-200);
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--white);
+  }
+
+  .benchmark-rank {
+    padding: 10px 20px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    font-weight: 500;
+  }
+
+  .rank-1 { background: #fff8e1; color: #b7860a; }
+  .rank-2 { background: #f0f0f0; color: #555; }
+  .rank-3 { background: #fdf1ec; color: #c96a30; }
+  .rank-4 { background: var(--gray-100); color: var(--gray-500); }
+
+  .benchmark-body { padding: 16px 20px; }
+
+  .benchmark-views {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .benchmark-views span {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--gray-500);
+    font-weight: normal;
+  }
+
+  .benchmark-format {
+    font-size: 11px;
+    color: var(--tiktok-blue);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  .benchmark-desc {
+    font-size: 13px;
+    color: var(--gray-800);
+  }
+
+  /* ── COMPARE TABLE ── */
+  .compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+  }
+
+  .compare-table th {
+    padding: 14px 20px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--black);
+    background: var(--black);
+    color: var(--white);
+  }
+
+  .compare-table th:first-child { border-radius: 4px 0 0 0; }
+  .compare-table th:last-child { border-radius: 0 4px 0 0; }
+
+  .compare-table td {
+    padding: 16px 20px;
+    font-size: 14px;
+    border-bottom: 1px solid var(--gray-200);
+    vertical-align: top;
+  }
+
+  .compare-table tr:last-child td { border-bottom: none; }
+
+  .compare-table td.cat {
+    font-weight: 600;
+    color: var(--gray-500);
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    width: 110px;
+  }
+
+  .upgrade-arrow {
+    color: var(--tiktok-pink);
+    font-size: 18px;
+    vertical-align: middle;
+    padding: 0 8px;
+  }
+
+  .upgrade-text {
+    font-weight: 700;
+    color: var(--black);
+  }
+
+  /* ── REWARD TIERS ── */
+  .reward-tiers {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border: 1px solid var(--gray-200);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-top: 24px;
+  }
+
+  .reward-tier {
+    padding: 28px 24px;
+    border-right: 1px solid var(--gray-200);
+  }
+  .reward-tier:last-child { border-right: none; }
+
+  .tier-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    font-weight: 500;
+    margin-bottom: 16px;
+  }
+
+  .tier-premium .tier-badge { background: #fff8e1; color: #b7860a; }
+  .tier-sns .tier-badge { background: var(--gray-100); color: var(--gray-800); }
+  .tier-basic .tier-badge { background: #f0f7ff; color: #3a7bd5; }
+
+  .tier-premium { background: #fffdf5; }
+
+  .tier-condition {
+    font-size: 12px;
+    color: var(--gray-500);
+    margin-bottom: 12px;
+    line-height: 1.5;
+  }
+
+  .tier-reward {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--black);
+  }
+
+  /* ── HOOKS ── */
+  .hooks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 24px 0;
+  }
+
+  .hook-item {
+    background: var(--black);
+    color: var(--white);
+    padding: 16px 24px;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .hook-item::before {
+    content: '▶';
+    color: var(--tiktok-pink);
+    font-size: 10px;
+    flex-shrink: 0;
+  }
+
+  /* ── TIMELINE ── */
+  .timeline { margin-top: 32px; }
+
+  .timeline-month {
+    margin-bottom: 32px;
+  }
+
+  .month-header {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    letter-spacing: 1px;
+    background: var(--black);
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 4px 4px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .month-sub {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--gray-500);
+    font-weight: normal;
+    letter-spacing: 0.08em;
+  }
+
+  .week-rows { border: 1px solid var(--gray-200); border-top: none; border-radius: 0 0 4px 4px; overflow: hidden; }
+
+  .week-row {
+    display: grid;
+    grid-template-columns: 72px 1fr 1fr;
+    border-bottom: 1px solid var(--gray-200);
+  }
+  .week-row:last-child { border-bottom: none; }
+
+  .week-num {
+    padding: 16px;
+    background: var(--gray-100);
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--gray-500);
+    display: flex;
+    align-items: flex-start;
+    border-right: 1px solid var(--gray-200);
+  }
+
+  .week-track {
+    padding: 14px 18px;
+    font-size: 13px;
+    border-right: 1px solid var(--gray-200);
+    line-height: 1.5;
+  }
+  .week-track:last-child { border-right: none; }
+
+  .track-label {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .track-a .track-label { color: var(--tiktok-pink); }
+  .track-b .track-label { color: var(--tiktok-blue); }
+
+  .milestone-row {
+    background: #fff9f0;
+    border-top: 1px solid #f0d9a0;
+    border-bottom: 1px solid #f0d9a0;
+  }
+
+  .milestone-row .week-num { background: #fdf2d8; color: #a07820; }
+  .milestone-cell {
+    grid-column: 2 / 4;
+    padding: 12px 18px;
+    font-size: 12px;
+    color: #a07820;
+    font-weight: 600;
+  }
+
+  .buffer-row { background: var(--gray-100); }
+
+  /* ── KEYWORDS ── */
+  .keyword-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+  }
+
+  .keyword-card {
+    border: 1px solid var(--gray-200);
+    border-radius: 4px;
+    padding: 20px 24px;
+    background: var(--white);
+  }
+
+  .keyword-lang {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .keyword-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .keyword-tag {
+    background: var(--black);
+    color: var(--white);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-family: 'DM Mono', monospace;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--black);
+    color: var(--white);
+    padding: 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-brand {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+  }
+
+  .footer-brand span { color: var(--tiktok-pink); }
+
+  .footer-contact {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--gray-500);
+    text-align: right;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 768px) {
+    :root { --section-pad: 48px 24px; }
+    .summary-band { grid-template-columns: repeat(2, 1fr); }
+    .benchmark-grid { grid-template-columns: 1fr; }
+    .reward-tiers { grid-template-columns: 1fr; }
+    .reward-tier { border-right: none; border-bottom: 1px solid var(--gray-200); }
+    .keyword-grid { grid-template-columns: 1fr; }
+    .bar-row { grid-template-columns: 80px 1fr 100px; }
+    .week-row { grid-template-columns: 60px 1fr; }
+    .week-track:last-child { display: none; }
+    .hero { padding: 60px 24px 48px; }
+    .hero::before { font-size: 160px; }
+    .footer { flex-direction: column; gap: 24px; text-align: center; }
+    .footer-contact { text-align: center; }
+  }
+
+  /* ── ANIMATION ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .section { animation: fadeUp 0.4s ease both; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-kv">
+    시스템파리 명동 팝업스토어<br>
+    TikTok 마케팅 제안서<br>
+    2026. 05<br>
+    CONFIDENTIAL
+  </div>
+  <div class="hero-tag">DARIMATI × 시스템파리</div>
+  <h1>틱톡으로<br>중국 관광객을<br>명동 <span class="accent">팝업</span>에<br>데려옵니다</h1>
+  <p class="hero-sub">TikTok & 샤오홍슈 인플루언서 시딩 — 5주 실행 로드맵</p>
+</div>
+
+<!-- SUMMARY BAND -->
+<div class="summary-band">
+  <div class="summary-item">
+    <div class="summary-label">총 예산</div>
+    <div class="summary-value">₩10,000,000</div>
+  </div>
+  <div class="summary-item">
+    <div class="summary-label">성과 보장</div>
+    <div class="summary-value">50만 뷰+</div>
+  </div>
+  <div class="summary-item">
+    <div class="summary-label">핵심 타겟</div>
+    <div class="summary-value">중국 관광객</div>
+  </div>
+  <div class="summary-item">
+    <div class="summary-label">실행 기간</div>
+    <div class="summary-value">5주</div>
+  </div>
+</div>
+
+<!-- SLIDE 1 -->
+<div class="section">
+  <div class="section-number">SLIDE 01</div>
+  <div class="section-title"><span class="title-bar"></span>왜 중국 관광객인가</div>
+
+  <div class="callout">
+    <span class="callout-icon">✈️</span>
+    <p><strong>한국 인바운드 관광객 국적별 비중 (2024년, 총 1,637만 명)</strong></p>
+  </div>
+
+  <div class="bar-chart">
+    <div class="bar-row">
+      <div class="bar-label">🇨🇳 중국</div>
+      <div class="bar-track"><div class="bar-fill china"></div></div>
+      <div class="bar-stat highlight">28.1% · 460만명</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">🇯🇵 일본</div>
+      <div class="bar-track"><div class="bar-fill japan"></div></div>
+      <div class="bar-stat">19.7% · 322만명</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">🇹🇭 동남아</div>
+      <div class="bar-track"><div class="bar-fill sea"></div></div>
+      <div class="bar-stat">10.3% · 169만명</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">🇹🇼 대만</div>
+      <div class="bar-track"><div class="bar-fill taiwan"></div></div>
+      <div class="bar-stat">9.0% · 147만명</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">🇺🇸 미국</div>
+      <div class="bar-track"><div class="bar-fill us"></div></div>
+      <div class="bar-stat">8.1% · 132만명</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">기타</div>
+      <div class="bar-track"><div class="bar-fill other"></div></div>
+      <div class="bar-stat">24.8% · 407만명</div>
+    </div>
+    <div class="source-note">출처: KTO 2024, 야놀자리서치 2025 H1</div>
+  </div>
+
+  <div class="callout pink">
+    <span class="callout-icon">📍 명동 집중도</span>
+    <p>서울 방문 외국인의 <strong>85.9%가 명동 방문</strong> · <strong>94%가 쇼핑 목적</strong><br>
+    중국 관광객 = 명동 외국인의 추정 <strong>40% 이상</strong></p>
+    <p style="margin-top:8px; font-size:11px; color: var(--gray-500);">출처: 서울관광재단 2023 외래관광객 실태조사</p>
+  </div>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="section">
+  <div class="section-number">SLIDE 02</div>
+  <div class="section-title"><span class="title-bar"></span>TikTok × 샤오홍슈 콘텐츠 볼륨</div>
+
+  <div class="callout">
+    <span class="callout-icon">📈</span>
+    <p><strong>플랫폼별 한국 여행 콘텐츠 규모</strong></p>
+  </div>
+
+  <div class="bar-chart">
+    <div class="bar-row">
+      <div class="bar-label">TikTok #seoul</div>
+      <div class="bar-track"><div class="bar-fill tiktok-seoul"></div></div>
+      <div class="bar-stat highlight">150억+ 뷰</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">TikTok #korea</div>
+      <div class="bar-track"><div class="bar-fill tiktok-korea"></div></div>
+      <div class="bar-stat">20억+ 뷰</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">샤오홍슈 게시물</div>
+      <div class="bar-track"><div class="bar-fill xhs-post"></div></div>
+      <div class="bar-stat">500만+ 건</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">샤오홍슈 검색량</div>
+      <div class="bar-track"><div class="bar-fill xhs-search"></div></div>
+      <div class="bar-stat">월 16억 · +61% YoY</div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="section">
+  <div class="section-number">SLIDE 03</div>
+  <div class="section-title"><span class="title-bar"></span>올리브영 검증 사례 (벤치마크)</div>
+
+  <div class="callout">
+    <span class="callout-icon">🔬</span>
+    <p><strong>"올리브영 × TikTok" 캠페인 성과 분석</strong><br>
+    동일 포맷을 시스템파리에 적용 가능</p>
+  </div>
+
+  <div class="benchmark-grid">
+    <div class="benchmark-card">
+      <div class="benchmark-rank rank-1">🥇 1위</div>
+      <div class="benchmark-body">
+        <div class="benchmark-views">220<span>만 뷰</span></div>
+        <div class="benchmark-format">브이로그 포맷</div>
+        <div class="benchmark-desc">"꼭 가야할 곳! 올리브영" — Aylen Park</div>
+      </div>
+    </div>
+    <div class="benchmark-card">
+      <div class="benchmark-rank rank-2">🥈 2위</div>
+      <div class="benchmark-body">
+        <div class="benchmark-views">140<span>만 뷰</span></div>
+        <div class="benchmark-format">그린스크린 포맷</div>
+        <div class="benchmark-desc">"꼭 사야할 리스트" — Heyin</div>
+      </div>
+    </div>
+    <div class="benchmark-card">
+      <div class="benchmark-rank rank-3">🥉 3위</div>
+      <div class="benchmark-body">
+        <div class="benchmark-views">35<span>만 뷰</span></div>
+        <div class="benchmark-format">그린스크린 포맷</div>
+        <div class="benchmark-desc">"쇼핑 필수 리스트" — lily</div>
+      </div>
+    </div>
+    <div class="benchmark-card">
+      <div class="benchmark-rank rank-4">4위</div>
+      <div class="benchmark-body">
+        <div class="benchmark-views">17<span>만 뷰</span></div>
+        <div class="benchmark-format">그린스크린 포맷</div>
+        <div class="benchmark-desc">"오프라인 매장 홍보" — diana</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="section">
+  <div class="section-number">SLIDE 04</div>
+  <div class="section-title"><span class="title-bar"></span>시스템파리 적용 비교</div>
+
+  <div class="callout pink">
+    <span class="callout-icon">⚡</span>
+    <p><strong>올리브영 vs 시스템파리 — 훅 강도 업그레이드</strong></p>
+  </div>
+
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th>구분</th>
+        <th>올리브영</th>
+        <th>시스템파리 (업그레이드)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="cat">메시지</td>
+        <td>"꼭 가야 할 곳"</td>
+        <td><span class="upgrade-arrow">→</span><span class="upgrade-text">"꼭 들려야 할 팝업"</span></td>
+      </tr>
+      <tr>
+        <td class="cat">후킹</td>
+        <td>"꼭 사야할 리스트"</td>
+        <td><span class="upgrade-arrow">→</span><span class="upgrade-text">"방문만 해도 명품급 선물!"</span></td>
+      </tr>
+      <tr>
+        <td class="cat">차별점</td>
+        <td>자발적 방문</td>
+        <td><span class="upgrade-arrow">→</span><span class="upgrade-text">확실한 보상 → 확실한 방문</span></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- SLIDE 5 -->
+<div class="section">
+  <div class="section-number">SLIDE 05</div>
+  <div class="section-title"><span class="title-bar"></span>방문 리워드 시스템</div>
+
+  <div class="callout">
+    <span class="callout-icon">🎣</span>
+    <p><strong>콘텐츠 훅 3종 세트</strong></p>
+  </div>
+
+  <div class="hooks-list">
+    <div class="hook-item">"한국 명동 가면 명품급 선물 준다고?!"</div>
+    <div class="hook-item">"방문만 해도 프리미엄 기프트 증정"</div>
+    <div class="hook-item">"한정 수량! 선착순 방문자만"</div>
+  </div>
+
+  <div class="callout gold" style="margin-top: 24px;">
+    <span class="callout-icon">🏆</span>
+    <p><strong>리워드 등급 구조</strong></p>
+  </div>
+
+  <div class="reward-tiers">
+    <div class="reward-tier tier-premium">
+      <div class="tier-badge">🥇 PREMIUM</div>
+      <div class="tier-condition">QR 인증 + 방문 + SNS 게시</div>
+      <div class="tier-reward">명품급 한정판 기프트</div>
+    </div>
+    <div class="reward-tier tier-sns">
+      <div class="tier-badge">🥈 SNS</div>
+      <div class="tier-condition">방문 + SNS 게시</div>
+      <div class="tier-reward">프리미엄 미니어처</div>
+    </div>
+    <div class="reward-tier tier-basic">
+      <div class="tier-badge">🥉 BASIC</div>
+      <div class="tier-condition">"틱톡 보고 왔다" 인증</div>
+      <div class="tier-reward">시그니처 굿즈</div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 6 -->
+<div class="section">
+  <div class="section-number">SLIDE 06</div>
+  <div class="section-title"><span class="title-bar"></span>5주 실행 로드맵</div>
+
+  <div class="timeline">
+    <!-- W1 -->
+    <div class="timeline-month">
+      <div class="month-header">
+        WEEK 1 — 키워드 & 기획
+        <span class="month-sub">준비 단계</span>
+      </div>
+      <div class="week-rows">
+        <div class="week-row">
+          <div class="week-num">W1</div>
+          <div class="week-track track-a">
+            <div class="track-label">Track A — 전략</div>
+            키워드 확정 · 바이럴 앵글 설계 · 훅 3종 확정
+          </div>
+          <div class="week-track track-b">
+            <div class="track-label">Track B — 크리에이터</div>
+            크리에이터 풀 확보 · 리워드 등급 설계
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- W2 -->
+    <div class="timeline-month">
+      <div class="month-header">
+        WEEK 2 — 제작 & 세팅
+        <span class="month-sub">인프라 구축</span>
+      </div>
+      <div class="week-rows">
+        <div class="week-row">
+          <div class="week-num">W2</div>
+          <div class="week-track track-a">
+            <div class="track-label">Track A — 제작</div>
+            콘텐츠 브리프 완성 · 시딩 템플릿 제작
+          </div>
+          <div class="week-track track-b">
+            <div class="track-label">Track B — 세팅</div>
+            QR 트래킹 세팅 · 리워드 물량 확보 · DM 인프라
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- W3-4 -->
+    <div class="timeline-month">
+      <div class="month-header">
+        WEEK 3–4 — 콘텐츠 발행
+        <span class="month-sub">핵심 실행 구간</span>
+      </div>
+      <div class="week-rows">
+        <div class="week-row">
+          <div class="week-num">W3</div>
+          <div class="week-track track-a">
+            <div class="track-label">Track A — TikTok</div>
+            콘텐츠 발행 시작 · Spark Ads 세팅
+          </div>
+          <div class="week-track track-b">
+            <div class="track-label">Track B — 샤오홍슈</div>
+            샤오홍슈 병행 발행 시작
+          </div>
+        </div>
+        <div class="week-row">
+          <div class="week-num">W4</div>
+          <div class="week-track track-a">
+            <div class="track-label">Track A — 모니터링</div>
+            실시간 성과 트래킹 · 알고리즘 분산
+          </div>
+          <div class="week-track track-b">
+            <div class="track-label">Track B — 최적화</div>
+            성과 비교 · 우수 콘텐츠 Boost
+          </div>
+        </div>
+        <div class="week-row milestone-row">
+          <div class="week-num">M</div>
+          <div class="milestone-cell">📋 중간 리포트 — 발행 현황 · 뷰수 · QR 방문 전환율</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- W5 -->
+    <div class="timeline-month">
+      <div class="month-header">
+        WEEK 5 — 마무리 & 인수인계
+        <span class="month-sub">종료 단계</span>
+      </div>
+      <div class="week-rows">
+        <div class="week-row">
+          <div class="week-num">W5</div>
+          <div class="week-track track-a">
+            <div class="track-label">Track A — 리포트</div>
+            최종 성과 리포트 · 전체 GMV · ROAS 분석
+          </div>
+          <div class="week-track track-b">
+            <div class="track-label">Track B — 제안</div>
+            우수 크리에이터 재계약 · 2라운드 기획 제안
+          </div>
+        </div>
+        <div class="week-row milestone-row">
+          <div class="week-num">🏁</div>
+          <div class="milestone-cell">최종 리포트 + 인수인계 완료 · 2라운드 제안서 제출</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 7 -->
+<div class="section">
+  <div class="section-number">SLIDE 07</div>
+  <div class="section-title"><span class="title-bar"></span>타겟 언어별 키워드 전략</div>
+
+  <div class="keyword-grid">
+    <div class="keyword-card">
+      <div class="keyword-lang">🇨🇳 중국어</div>
+      <div class="keyword-tags">
+        <span class="keyword-tag">韩国旅游</span>
+        <span class="keyword-tag">首尔必去</span>
+        <span class="keyword-tag">明洞</span>
+        <span class="keyword-tag">明洞快闪店</span>
+        <span class="keyword-tag">韩国打卡</span>
+      </div>
+    </div>
+    <div class="keyword-card">
+      <div class="keyword-lang">🇯🇵 일본어</div>
+      <div class="keyword-tags">
+        <span class="keyword-tag">渡韓</span>
+        <span class="keyword-tag">韓国旅行</span>
+        <span class="keyword-tag">明洞ショッピング</span>
+      </div>
+    </div>
+    <div class="keyword-card">
+      <div class="keyword-lang">🇺🇸 영어</div>
+      <div class="keyword-tags">
+        <span class="keyword-tag">Seoul travel</span>
+        <span class="keyword-tag">Myeongdong popup</span>
+        <span class="keyword-tag">Must visit Seoul</span>
+      </div>
+    </div>
+    <div class="keyword-card">
+      <div class="keyword-lang">🌏 동남아</div>
+      <div class="keyword-tags">
+        <span class="keyword-tag">เที่ยวเกาหลี</span>
+        <span class="keyword-tag">Du lịch Hàn Quốc</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-brand">DARI<span>MATI</span></div>
+  <div class="footer-contact">
+    DARI MATI Inc.<br>
+    company@darimati.us<br>
+    2026. 05 · CONFIDENTIAL
+  </div>
+</div>
+
+</body>
+</html>
